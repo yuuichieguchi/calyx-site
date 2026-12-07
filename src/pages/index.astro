@@ -83,10 +83,10 @@ const features = featureLayout.map((entry) => {
   <head>
     <LandingHead
       title="Calyx | Run more coding agents without babysitting more terminals"
-      description="Calyx is a native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, and pi side by side."
+      description="Calyx is a native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, pi, and Google Antigravity side by side."
       canonical="https://getcalyx.app/"
       ogTitle="Calyx: run more coding agents without babysitting more terminals"
-      ogDescription="A native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, and pi side by side."
+      ogDescription="A native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, pi, and Google Antigravity side by side."
       ogUrl="https://getcalyx.app/"
       ogImageAlt="The Agents Sidebar listing three connected agents with their state, pane title, and CLI name."
     />
@@ -110,7 +110,7 @@ const features = featureLayout.map((entry) => {
       <div class="wrap">
         <Hero
           heading="Run more coding agents without babysitting more terminals."
-          lead="Calyx is a native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, and pi side by side. Live status for every agent, one panel for the prompts they raise, sessions that survive a quit, and diff review that goes back to the pane that wrote the code."
+          lead="Calyx is a native macOS terminal for running Claude Code, Codex, OpenCode, Hermes, Grok, pi, and Google Antigravity side by side. Live status for every agent, one panel for the prompts they raise, sessions that survive a quit, and diff review that goes back to the pane that wrote the code."
           downloadLabel="Download for Mac"
           downloadHref={ZIP_URL}
           chipText={chipText}
@@ -172,7 +172,7 @@ const features = featureLayout.map((entry) => {
           items={[
             { question: 'Which Macs can run Calyx?', answer: 'macOS 26 Tahoe or later, on Apple Silicon (arm64). There is no Intel build.' },
             { question: 'What does it cost?', answer: 'Nothing. Calyx is open source under the MIT license.' },
-            { question: 'Which agents does it work with?', answer: 'Claude Code, Codex, OpenCode, Hermes, Grok, and pi, plus panes hosted by herdr.' },
+            { question: 'Which agents does it work with?', answer: 'Claude Code, Codex, OpenCode, Hermes, Grok, pi, and Google Antigravity, plus panes hosted by herdr.' },
             { question: 'Does Calyx approve anything on its own?', answer: 'No. The approval integration is off until you turn it on in Settings, and auto-approval is a separate opt-in on top of that. pi ships no permission prompt of its own, so with the integration off its tool calls run unreviewed.' },
             { question: 'How does it relate to Ghostty?', answer: 'Calyx renders with libghostty from Ghostty v1.3.1, reads ~/.config/ghostty/config, and can bind its own operations to Ghostty keybind actions.' },
             { question: 'Do sessions survive quitting the app?', answer: 'They do once you enable persistent sessions. A calyx-session daemon holds them, and the Session Browser reattaches. Deploy calyx-session to an SSH host to do the same remotely.' },

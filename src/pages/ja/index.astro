@@ -83,10 +83,10 @@ const features = featureLayout.map((entry) => {
   <head>
     <LandingHead
       title="Calyx | コーディングエージェントを並列実行し、監視する"
-      description="Calyx は Claude Code、Codex、OpenCode、Hermes、Grok、pi を並べて動かす macOS ネイティブのターミナルです。"
+      description="Calyx は Claude Code、Codex、OpenCode、Hermes、Grok、pi、Google Antigravity を並べて動かす macOS ネイティブのターミナルです。"
       canonical="https://getcalyx.app/ja/"
       ogTitle="Calyx: コーディングエージェントを並列実行し、監視する"
-      ogDescription="Claude Code、Codex、OpenCode、Hermes、Grok、pi を並べて動かす macOS ネイティブのターミナル。"
+      ogDescription="Claude Code、Codex、OpenCode、Hermes、Grok、pi、Google Antigravity を並べて動かす macOS ネイティブのターミナル。"
       ogUrl="https://getcalyx.app/ja/"
       ogImageAlt="接続中のエージェント 3 つが、状態、ペインのタイトル、CLI 名とともに並んだエージェントサイドバー。"
     />
@@ -111,7 +111,7 @@ const features = featureLayout.map((entry) => {
         <Hero
           heading="コーディングエージェントを並列実行し、監視する"
           headingSegments={['コーディングエージェントを', '並列実行し、監視する']}
-          lead="Calyx は Claude Code、Codex、OpenCode、Hermes、Grok、pi を並べて動かす macOS ネイティブのターミナルです。各エージェントの状態が一覧で見え、エージェントが出すプロンプトはひとつのパネルに届き、セッションはアプリを終了しても残り、diff レビューはコードを書いたペインにそのまま返せます。"
+          lead="Calyx は Claude Code、Codex、OpenCode、Hermes、Grok、pi、Google Antigravity を並べて動かす macOS ネイティブのターミナルです。各エージェントの状態が一覧で見え、エージェントが出すプロンプトはひとつのパネルに届き、セッションはアプリを終了しても残り、diff レビューはコードを書いたペインにそのまま返せます。"
           downloadLabel="Mac 用をダウンロード"
           downloadHref={ZIP_URL}
           chipText={chipText}
@@ -173,7 +173,7 @@ const features = featureLayout.map((entry) => {
           items={[
             { question: 'どの Mac で動きますか？', answer: 'macOS 26 Tahoe 以降の Apple Silicon (arm64) です。Intel 版はありません。' },
             { question: '料金はかかりますか？', answer: 'かかりません。MIT ライセンスのオープンソースです。' },
-            { question: 'どのエージェントに対応していますか？', answer: 'Claude Code、Codex、OpenCode、Hermes、Grok、pi、および herdr がホストするペインです。' },
+            { question: 'どのエージェントに対応していますか？', answer: 'Claude Code、Codex、OpenCode、Hermes、Grok、pi、Google Antigravity、および herdr がホストするペインです。' },
             { question: 'Calyx が勝手に承認することはありますか？', answer: 'ありません。承認の連携は Settings で有効にするまで動かず、自動承認はさらに別のオプトインです。pi は自身の権限プロンプトを持たないため、連携を切っている間、pi のツール呼び出しはレビューされずに実行されます。' },
             { question: 'Ghostty とはどういう関係ですか？', answer: '描画には Ghostty v1.3.1 の libghostty を使い、~/.config/ghostty/config を読み込みます。Ghostty のキーバインド設定から Calyx の操作を呼ぶこともできます。' },
             { question: 'アプリを終了してもセッションは残りますか？', answer: '永続セッションを有効にすれば残ります。calyx-session デーモンが保持し、Session Browser から再接続できます。SSH 先に calyx-session を配置すれば、リモートでも同じように使えます。' },
